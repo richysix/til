@@ -17,6 +17,12 @@ git switch -c task/parser_interface_upgrade --track origin/task/parser_interface
 git ls-tree -r master --name-only
 ```
 
+## List just file names changed between two commits
+
+```bash
+git diff --name-only commit1..commit2
+```
+
 ## Find out when a file was added to a repository
 
 from [this answer](https://stackoverflow.com/questions/11533199/how-to-find-the-commit-in-which-a-given-file-was-added)
