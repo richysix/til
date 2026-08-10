@@ -1,6 +1,8 @@
-# Including specific files with rsync
+# rsync
 
-## Copying certain files and directories recursively
+## Including specific files with rsync
+
+### Copying certain files and directories recursively
 
 Say you have a directory hierarchy and you want to replicate the directory
 structure and copy some (e.g. pdf files), but not all the files within the
@@ -16,3 +18,25 @@ rsync -avz --filter "+ *.pdf" --filter "+ */" --filter "- *" source:directory de
 ```
 
 From [this question](https://unix.stackexchange.com/questions/2161/rsync-filter-copying-one-pattern-only) on Stack Exchange
+
+## Archiving across different systems
+
+The archive option `-a`, implies `-Dgloprt`
+```
+-D Also transfer device and special files.
+-g Set the group name to match the source
+-l Also transfer symbolic links
+-o Set the user name to match the source, with similar matching logic as for -g
+-p Set destination file or directory permissions to match the source when it is updated
+-r recursive. If source designates a directory, synchronise the directory and the entire subtree connected at that point
+-t times. Set destination file and directory modification time to match the source when it is updated or created
+```
+If the group name doesn't exist on the destination, the group number is used which can cause problems if that group id exists and isn't what you want the group setting to.
+
+Solution:
+Add `--no-group`
+
+eg.
+```
+rsync -avz --no-group <source> <dest>
+```
