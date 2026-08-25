@@ -9,9 +9,15 @@ Inspired by <https://github.com/readme/guides/private-documentation> and <https:
 ## Commmand Line
 
 -   [Start ssh-agent](command_line/start-ssh-agent.md)
--   [Copying certain files and directories recursively](command_line/rsync-include-exclude.md)
 -   [Convert inkscape svg to pdf](command_line/inkscape-svg-to-pdf.md)
 -   [Change default application for file types](command_line/duti.md)
+-   [Options to tr](command_line/tr-options.md)
+-   [Accessing argument to previous commands](command_line/exclamation-var.md)
+
+## rsync
+
+-   [Copying certain files and directories recursively](command_line/rsync-include-exclude.md#including-specific-files-with-rsync)
+-   [Archiving across different filesystems](command_line/rsync-include-exclude.md#archiving-across-different-systems)
 
 ## Git
 
