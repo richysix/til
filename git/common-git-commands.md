@@ -11,6 +11,12 @@ e.g.
 git switch -c task/parser_interface_upgrade --track origin/task/parser_interface_upgrade
 ```
 
+## Create an upstream branch from a local branch that isn't a tracking branch
+
+```
+git push --set-upstream origin <branch-name>
+```
+
 ## List all the files being tracked in a repository
 
 ```bash
