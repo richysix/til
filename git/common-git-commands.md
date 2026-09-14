@@ -8,7 +8,9 @@ git switch -c branch_name --track remote/branch_name
 
 e.g.
 ```
-git switch -c task/parser_interface_upgrade --track origin/task/parser_interface_upgrade
+branch_name=task/parser_interface_upgrade
+remote=origin
+git switch -c ${branch_name} --track ${remote}/${branch_name}
 ```
 
 ## Create an upstream branch from a local branch that isn't a tracking branch
