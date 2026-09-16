@@ -7,8 +7,12 @@ git switch -c branch_name --track remote/branch_name
 ```
 
 e.g.
+Create variable branch_name
 ```
 branch_name=task/parser_interface_upgrade
+```
+Use it to create tracking branch with the same name
+```
 remote=origin
 git switch -c ${branch_name} --track ${remote}/${branch_name}
 ```
