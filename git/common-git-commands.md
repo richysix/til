@@ -35,6 +35,27 @@ git ls-tree -r master --name-only
 git diff --name-only commit1..commit2
 ```
 
+## Limit diff to specific files
+
+```bash
+git diff commit1..commit2 files...
+e.g.
+git diff HEAD..c4ebd23fc64a9242f01aab7000ab97c0983946b0 src/python/ensembl/vep/config/parser/config.py
+```
+
+## Apply output from diff to files
+
+Either create patchfile and apply
+```bash
+git diff commit1..commit2 > file.patch
+git apply file.patch
+```
+
+Or pipe output of diff straight to apply
+```bash
+git diff commit1..commit2 | git apply -
+```
+
 ## Find out when a file was added to a repository
 
 from [this answer](https://stackoverflow.com/questions/11533199/how-to-find-the-commit-in-which-a-given-file-was-added)
