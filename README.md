@@ -13,6 +13,7 @@ Inspired by <https://github.com/readme/guides/private-documentation> and <https:
 -   [Change default application for file types](command_line/duti.md)
 -   [Options to tr](command_line/tr-options.md)
 -   [Accessing argument to previous commands](command_line/exclamation-var.md)
+-   [Copying large ammounts of text inside `screen`](command_line/screen/copy-paste-with-screen.md)
 
 ## rsync
 
